@@ -8,3 +8,6 @@ Click API to see full documentation.
 [BOOSE Exception source files](https://github.com/dmullier/BOOSE-Docs/tree/main/BOOSEExceptions)
 
 [BOOSE Interface source files](https://github.com/dmullier/BOOSE-Docs/tree/main/BOOSEInterfaces)
+
+
+<img src="logo.svg" alt="BOOSE Programming Language Logo" width="260" />
